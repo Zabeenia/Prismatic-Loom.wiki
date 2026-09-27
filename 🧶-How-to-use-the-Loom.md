@@ -1,5 +1,3 @@
-## 🧶 How to use the Loom
-
 **Main Menu: click the 📘 blue and 📗 green book**
 
 Closing and reopening a book will reset its selection.
