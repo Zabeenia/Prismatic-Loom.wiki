@@ -1,5 +1,3 @@
-**🔃 Layer swapping**
-
 ## 🧶 How to use the Loom
 
 **Main Menu: click the 📘 blue and 📗 green book**
