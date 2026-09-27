@@ -12,4 +12,4 @@ To craft a Prismatic Loom, you first need Prismatic Yarn. Combine 1 block of whi
 
 **🎨 Create a carpet with a pattern and a border**
 
-![Pattern and Border](https://i.ibb.co/H1x7F0z/pattern.png) to the Prismatic-Loom wiki!
+![Pattern and Border](https://i.ibb.co/H1x7F0z/pattern.png)
