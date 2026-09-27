@@ -1,11 +1,11 @@
-**Main Menu: click the 📘 blue and 📗 green book**
+**Main Menu: click the 📘 blue and 📗 green books**
 
 Closing and reopening a book will reset its selection.
 
 ![Main Menu](https://i.ibb.co/ns9K1Kdb/Loom-Menu-1.png)
 
 
-Choose a pattern and/or a border
+Choose a pattern and/or a border.
 
 ![Full Menu](https://i.ibb.co/SDXGbqFy/Loom-Menu-2.png)
 
