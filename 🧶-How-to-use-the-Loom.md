@@ -21,6 +21,8 @@ Use the layer button to swap the pattern and border order if needed.
 
 Click the output slot to get your prismatic carpet!
 
+Once crafted, a Prismatic Carpet is considered finished and can't be edited again in the Loom. Choose wisely 😊
+
 ![Create](https://i.ibb.co/zh3XL3wW/Loom-Menu-3.png)
 
 
