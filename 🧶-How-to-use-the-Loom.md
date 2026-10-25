@@ -7,7 +7,7 @@ Closing and reopening a book will reset its selection.
 
 Choose a pattern and/or a border.
 
-![Full Menu](https://i.ibb.co/SDXGbqFy/Loom-Menu-2.png)
+![Full Menu](https://i.ibb.co/0jXSpPCB/Loom-Menu-2.png)
 
 
 🔃 Layer Change
@@ -23,11 +23,13 @@ Click the output slot to get your prismatic carpet!
 
 Once crafted, a Prismatic Carpet is considered finished and can't be edited again in the Loom. Choose wisely 😊
 
-![Create](https://i.ibb.co/zh3XL3wW/Loom-Menu-3.png)
+![Create](https://i.ibb.co/n8bcY8Gt/Loom-Menu-3.png)
 
 
 😎 Example of the final product!
 
 Enjoy!
 
-![Example](https://i.ibb.co/ks5wGFkW/Final.png)
+![Example](https://i.ibb.co/jZJXNywX/Final.png)
+![Example](https://i.ibb.co/Ndz3RXwc/Snowflake.png)
+![Example](https://i.ibb.co/Ndz3RXwc/Snowflake.png)
