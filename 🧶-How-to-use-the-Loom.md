@@ -32,4 +32,4 @@ Enjoy!
 
 ![Example](https://i.ibb.co/jZJXNywX/Final.png)
 ![Example](https://i.ibb.co/Ndz3RXwc/Snowflake.png)
-![Example](https://i.ibb.co/Ndz3RXwc/Snowflake.png)
+![Example](https://i.ibb.co/5gpK9Lf9/Ornamental.png)
